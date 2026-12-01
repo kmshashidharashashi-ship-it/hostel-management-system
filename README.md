@@ -292,4 +292,5 @@ The official project submission requires capturing verifiable snapshots. Store y
 
 - [ ] #output
 
+- [ ] [home page 1](https://github.com/kmshashidharashashi-ship-it/hostel-management-system/blob/main/Screenshot%202026-12-01%20140427.png?raw=true)
 - [ ] []()
