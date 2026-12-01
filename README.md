@@ -289,3 +289,7 @@ The official project submission requires capturing verifiable snapshots. Store y
 - [x] **Sample Data:** 12 diverse sample records seeded via `DataInitializer.java` and `hostel_management.sql`
 - [x] **Documentation:** Comprehensive `project-report.md`, `api-documentation.md`, and `test-cases.md`
 - [x] **Eclipse IDE Readiness:** Fully standard Maven structure, ready to import and run with 1 click.
+
+- [ ] #output
+
+- [ ] []()
