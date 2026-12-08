@@ -296,3 +296,6 @@ The official project submission requires capturing verifiable snapshots. Store y
 - [ ] [student pending fees](https://github.com/kmshashidharashashi-ship-it/hostel-management-system/blob/main/Screenshot%202026-12-01%20140448.png?raw=true)
 - [ ] [hstl std reports](https://github.com/kmshashidharashashi-ship-it/hostel-management-system/blob/main/Screenshot%202026-12-01%20140619.png?raw=true)
       
+<img width="1920" height="1020" alt="Screenshot 2026-12-01 140448" src="https://github.com/user-attachments/assets/87249303-1672-4f7e-a1b3-1ecf664f2867" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-01 140619" src="https://github.com/user-attachments/assets/66fd3e7d-5632-4d34-8546-562b3269bfbc" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-01 140427" src="https://github.com/user-attachments/assets/1016f79f-0af4-413d-8d9a-4eba9c24ec3f" />
